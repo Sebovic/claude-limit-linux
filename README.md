@@ -1,6 +1,20 @@
 # Claude Limit Linux
 
-A GNOME Shell extension that shows your Claude Code usage limits in the top bar: the 5-hour window and the weekly window as two small rings. While Claude Code is working, a little pixel mascot pulls out a laptop and types.
+See your Claude Code 5-hour and weekly usage limits in the GNOME top bar, without leaving your editor and without sending a single network request. While Claude Code is working, a little pixel mascot pulls out a laptop and types.
+
+![The indicator: the mascot types while Claude works, a ring turns yellow when a limit gets high](docs/images/demo.gif)
+
+**Quick start** (Ubuntu / GNOME 50+, Claude Code installed):
+
+```bash
+git clone https://github.com/Sebovic/claude-limit-linux.git
+cd claude-limit-linux
+bash install.sh
+```
+
+Log out and back in, send a message in Claude Code, done. More in [Install](#install).
+
+## What you get
 
 ![The top bar with the menu open](docs/images/menu.png)
 

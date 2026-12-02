@@ -2,6 +2,8 @@
 
 GNOME rozšírenie, ktoré ukazuje využitie limitov Claude Code na hornej lište: panáčik Claude Code a dva krúžky (`5h ◔ 7d ◔`). Po kliknutí sa otvorí menu ako v Claude: pásik, percentá a čas resetu pre každý limit. Kým Claude Code pracuje, panáčik vytiahne laptop a ťuká doň.
 
+![Ukazovateľ: panáčik ťuká, kým Claude pracuje, a krúžok zožltne pri vysokom limite](docs/images/demo.gif)
+
 Overené na Ubuntu 26.04, GNOME Shell 50.1, Wayland, Claude Code 2.1.331.
 
 Podrobná dokumentácia je po anglicky: [README.md](README.md) a priečinok [docs](docs).
