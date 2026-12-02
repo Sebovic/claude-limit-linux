@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" shape-rendering="crispEdges">
+  <g transform="translate(0 3)">
+    <path fill="#d97757" d="M3 0h16v6h3v3h-3v3h-1v3h-2v-3h-1v3h-2v-3h-4v3h-2v-3h-1v3h-2v-3h-1v-3h-3v-3h3z"/>
+    <path fill="#000000" d="M6 3h2v3h-2zM14 3h2v3h-2z"/>
+  </g>
+</svg>

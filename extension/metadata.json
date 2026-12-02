@@ -1,0 +1,7 @@
+{
+  "uuid": "claude-limit-linux@sebovic.github.io",
+  "name": "Claude Usage",
+  "description": "Shows Claude Code 5-hour and weekly limits in the top bar.",
+  "shell-version": ["50", "51"],
+  "version": 1
+}

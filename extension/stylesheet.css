@@ -1,0 +1,65 @@
+.claude-usage-box {
+    spacing: 8px;
+}
+
+.claude-usage-logo {
+    icon-size: 22px;
+}
+
+.claude-usage-mascot {
+    width: 32px;
+    height: 30px;
+}
+
+.claude-usage-group {
+    spacing: 4px;
+}
+
+.claude-usage-ring {
+    width: 14px;
+    height: 14px;
+}
+
+.claude-usage-ring-normal {
+    color: #3987e5;
+}
+
+.claude-usage-ring-warning {
+    color: #f8e45c;
+}
+
+.claude-usage-ring-critical {
+    color: #ff7b63;
+}
+
+.claude-usage-menu {
+    min-width: 360px;
+}
+
+.claude-usage-line {
+    spacing: 10px;
+}
+
+.claude-usage-window {
+    spacing: 7px;
+}
+
+.claude-usage-bar {
+    height: 5px;
+}
+
+.claude-usage-bar-normal {
+    color: #3987e5;
+}
+
+.claude-usage-bar-warning {
+    color: #f8e45c;
+}
+
+.claude-usage-bar-critical {
+    color: #ff7b63;
+}
+
+.claude-usage-warning {
+    color: #f8e45c;
+}

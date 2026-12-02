@@ -1,0 +1,5 @@
+{
+  "name": "topbar-limits",
+  "version": "0.1.0",
+  "description": "Writes the rate limit windows to a local file for the GNOME top bar"
+}
