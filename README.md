@@ -2,7 +2,7 @@
 
 See your Claude Code 5-hour and weekly usage limits in the GNOME top bar, without leaving your editor and without sending a single network request. While Claude Code is working, a little pixel mascot pulls out a laptop and types.
 
-![The indicator: the mascot types while Claude works, a ring turns yellow when a limit gets high](docs/images/demo.gif)
+<p align="center"><img src="docs/images/demo.gif" alt="The indicator: the mascot types while Claude works, a ring turns yellow when a limit gets high" width="100%"></p>
 
 **Quick start** (Ubuntu / GNOME 50+, Claude Code installed):
 
